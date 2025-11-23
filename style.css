@@ -1,0 +1,110 @@
+body {
+            margin: 0;
+            font-family: Arial, Helvetica, 'Times New Roman',;
+            background-color: #36c0f7;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: #1a73e8;
+        }
+
+        h1, h2, h3 {
+            margin: 0 0 10px 0;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        
+        header {
+            text-align: center;
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        header a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: white;
+            color: #1a73e8;
+            font-weight: bold;
+            border-radius: 25px;
+            transition: 0.3s;
+        }
+        
+
+        .about {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgb(173, 68, 68);
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        
+
+        .skills {
+            margin-top: 15px;
+            background: pink;
+            padding: 10px;
+            border-radius: 5px;
+        }
+                .skills ul {
+            list-style: disc inside;
+            margin-top: 10px;
+                }
+
+       
+        .projects {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        #projects h2 {
+            text-align: center;
+            color: #1a73e8;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .about, .projects {
+                padding: 20px;
+            }
+        }
+         @media (max-width: 600px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+        }
